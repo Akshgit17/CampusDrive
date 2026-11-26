@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Royal Primary Palette */
+  --color-royal-50: #EEF2FF;
+  --color-royal-100: #DCE4FF;
+  --color-royal-200: #B9C8FF;
+  --color-royal-300: #8BA3FF;
+  --color-royal-400: #5A7BFF;
+  --color-royal-500: #2E5BFF;
+  --color-royal-600: #2348E6;
+  --color-royal-700: #1C3AC0;
+  --color-royal-800: #182F96;
+  --color-royal-900: #1E2A8A;
+
+  /* Violet Accent Palette */
+  --color-violet-50: #F5F3FF;
+  --color-violet-100: #EDE9FE;
+  --color-violet-200: #DDD6FE;
+  --color-violet-300: #C4B5FD;
+  --color-violet-400: #A78BFA;
+  --color-violet-500: #8B5CF6;
+  --color-violet-600: #7C3AED;
+  --color-violet-700: #6D28D9;
+  --color-violet-800: #5B21B6;
+  --color-violet-900: #4C1D95;
+
+  /* Ink Neutrals */
+  --color-canvas: #F7F6FB;
+  --color-ink-100: #EEEDF5;
+  --color-ink-200: #D9D6EA;
+  --color-ink-300: #B7B9CC;
+  --color-ink-500: #6B6E8C;
+  --color-ink-700: #3A3D5C;
+  --color-ink-900: #141632;
+
+  /* Semantic */
+  --color-status-success: #10B981;
+  --color-status-info: #06B6D4;
+  --color-status-warning: #F59E0B;
+  --color-status-danger: #FF7A6B;
+  --color-status-error: #DC2626;
+
+  /* Surfaces */
+  --color-surface-lavender: #EFEBFF;
+  --color-surface-peach: #FFE9DC;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--color-ink-900);
+  background-color: var(--color-canvas);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-canvas);
+  color: var(--color-ink-900);
+  -webkit-font-smoothing: antialiased;
+}
