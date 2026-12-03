@@ -1,5 +1,5 @@
 from datetime import date, datetime
-from typing import List, Optional
+from typing import TYPE_CHECKING, List, Optional
 from sqlalchemy import (
     BigInteger,
     Boolean,
@@ -17,6 +17,12 @@ from sqlalchemy import (
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.database.base import Base, TimestampMixin
+
+if TYPE_CHECKING:
+    from app.modules.auth.models import User
+    from app.modules.drives.models import JobPosition, PlacementDrive
+    from app.modules.institutions.models import Institution
+    from app.modules.students.models import StudentProfile
 
 
 class Offer(Base, TimestampMixin):
