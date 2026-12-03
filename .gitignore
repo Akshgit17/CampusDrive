@@ -1,0 +1,14 @@
+# Dependencies & Build Outputs
+node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment Secrets & Local Runtime Data
+.env
+*.db
+backend/storage/uploads/
+
+# OS & Editor Metadata
+.DS_Store
